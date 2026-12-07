@@ -5,6 +5,8 @@ edition = "2024"
 authors = ["Adolfo Gómez <dkmaster@dkmon.com>"]
 description = "LDAP client library for UDS, implemented in Rust with PyO3 bindings"
 license = "BSD-3-Clause"
+# Distributed as a Python wheel (maturin); not for crates.io.
+publish = false
 
 [lib]
 name = "uds_ldap_client"
